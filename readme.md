@@ -2,4 +2,5 @@
 
 Example project for demonstrating git-github workflow
 
-Add a new line to readme file
+## Summary
+Here are the steps to building a new git project
